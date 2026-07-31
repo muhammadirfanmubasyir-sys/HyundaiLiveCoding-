@@ -1,0 +1,1 @@
+rootProject.name = "haeid-java-be-test"
