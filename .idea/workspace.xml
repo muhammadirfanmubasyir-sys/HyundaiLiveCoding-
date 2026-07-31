@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="1bb5159a-382a-4160-a450-5d96960fc766" name="Changes" comment="">
+    <list default="true" id="1bb5159a-382a-4160-a450-5d96960fc766" name="Changes" comment="initial commit">
       <change beforePath="$PROJECT_DIR$/src/main/java/com/haeid/CacheImpl.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/haeid/CacheImpl.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -30,6 +30,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "muhammadirfanmubasyir-sys"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/muhammadirfanmubasyir-sys/HyundaiLiveCoding-.git",
+    "accountId": "d618f5bf-a6f5-49d4-8065-64e3f3df8746"
+  }
+}]]></component>
   <component name="JavaAutoRunManager">
     <enabled-run-configurations>
       <run-configuration type="GradleRunConfiguration" name="Test1FifoCacheTest.evictsFirstInserted" />
@@ -46,6 +58,7 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Gradle.Test1FifoCacheTest.evictsFirstInserted.executor": "Run",
     "Gradle.Test1FifoCacheTest.executor": "Run",
     "Gradle.Test1FifoCacheTest.putAndGetWork.executor": "Run",
@@ -58,6 +71,7 @@
     "ModuleVcsDetector.initialDetectionPerformed": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "codeWithMe.voiceChat.enabledByDefault": "false",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
@@ -256,6 +270,10 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="initial commit" />
+    <option name="LAST_COMMIT_MESSAGE" value="initial commit" />
   </component>
   <component name="XDebuggerManager">
     <breakpoint-manager>

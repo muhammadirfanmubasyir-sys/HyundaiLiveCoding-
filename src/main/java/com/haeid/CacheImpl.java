@@ -79,7 +79,6 @@ public class CacheImpl<E extends CacheEntry<?, ?>> implements Cache<E> {
         //check if element still exist in queue
         if (! mCache.contains(obj)) return null;
 
-    //    decrementCacheSize();
 
         return (E) obj;
 
@@ -93,7 +92,7 @@ public class CacheImpl<E extends CacheEntry<?, ?>> implements Cache<E> {
             if (item instanceof TtlAwareCacheEntry) {
                 TtlAwareCacheEntry oCache = (TtlAwareCacheEntry) item;
                 if ( oCache.getExpireAt().isBefore(Instant.now()) ) {
-                    System.out.println("Foud expired item");
+                    System.out.println("Found expired item");
                     iterator.remove(); //remove from queue
                     cacheMap.remove(oCache.getKey()); //remove from map
                     decrementCacheSize();
